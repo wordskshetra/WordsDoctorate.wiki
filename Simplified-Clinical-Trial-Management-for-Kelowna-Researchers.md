@@ -1,8 +1,4 @@
 
-![Pharmaceutical Analysis Services (1)](https://github.com/user-attachments/assets/c1dd55b7-4fb4-4967-8a11-af5df3faf9b2)
-
-
-
 ![Pharmaceutical Analysis Services (7)](https://github.com/user-attachments/assets/37ed1a13-f713-4328-8cf6-f00290ef12b7)
 
 
