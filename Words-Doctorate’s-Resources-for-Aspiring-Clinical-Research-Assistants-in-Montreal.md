@@ -1,5 +1,5 @@
 
-![Plant Biology and Agriculture Solutions  (12)](https://github.com/user-attachments/assets/fb0918e3-5cb8-49b4-a984-708f437df4e0)
+![Clinical Research Assistant in Montreal, USA](https://github.com/user-attachments/assets/d95be70a-1a7a-458d-86ce-ff8f1970ab10)
 
 
 A Clinical Research Assistant is an important pillar in the healthcare and pharmaceutical sectors in Montreal, Canada, as they provide specific needed support to clinical trials in order for research studies to be conducted with proper efficiency and ethics. With all the resources for biomedical research and innovation, opportunities have opened up and are rather rewarding. The paper elucidates the roles, responsibilities, qualifications, and opportunities for those who seek a career as a Clinical Research Assistant in Montreal, Canada.
